@@ -10,7 +10,7 @@ to reduce risk. In this case I am exploring the suitable neighborhood in Toronto
 1. A Wikipedia page exists that has all the information we need to explore and cluster the neighborhoods in Toronto:
 https://en.wikipedia.org/wiki/List_of_postal_codes_of_Canada:_M
 2. Csv file that has the geographical coordinates of each postal code:
-http://cocl.us/Geospatial_data
+http://cocl.us/Geospatial_data 
 3.FourSquare API to collect data about locations of gyms in the city of Toronto. 
 https://api.foursquare.com/v2/venues/explore?&client_id={}&client_secret={}&v={}&ll={},{}&radius={}&limit={}
 
